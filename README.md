@@ -116,9 +116,6 @@ Models are saved using joblib:
 - Includes all fitted parameters and seasonality components
 - Load models to generate future forecasts without retraining
 
-## Contributing
-
-Contributions are welcome! Feel free to open issues or submit pull requests.
 
 ## License
 
